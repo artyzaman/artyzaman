@@ -1,6 +1,6 @@
 ## Arno Zaman
 
-AI-native marketer for hospitality. Antwerp, Belgium.
+AI-native marketer. Antwerp, Belgium.
 
 
 
