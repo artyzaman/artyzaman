@@ -2,9 +2,7 @@
 
 AI-native marketer for hospitality. Antwerp, Belgium.
 
-I work on one question: **why do hotels pay 15-25% commission to be found,
-when they could be found directly?** That question now also runs through AI
-assistants, which is where most hotel websites quietly fall over.
+
 
 I don't only advise on this. I build the tooling I use, and I publish the parts
 that are useful to someone else.
@@ -18,10 +16,9 @@ that are useful to someone else.
 
 ### Elsewhere
 
-- Marketing specialist at Kingsberry, and guest lecturer in performance marketing
-  and social media at AP Hogeschool and EHSAL.
+- Marketing specialist at Kingsberry, and guest lecturer in performance marketing.
 - Previously press & digital officer at a UCI WorldTour cycling team.
-- Building [Studio Zaman](https://studiozaman.be), where the hotel work lives.
+- Check arnozaman.be for my other work
 
 Mostly Python and JavaScript, mostly in service of something that has to earn its
 keep by Friday.
